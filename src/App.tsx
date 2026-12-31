@@ -1,4 +1,3 @@
-import { ActivityTicker } from './sections/ActivityTicker'
 import { ClosingCta } from './sections/ClosingCta'
 import { Community } from './sections/Community'
 import { Conference } from './sections/Conference'
@@ -18,7 +17,6 @@ function App() {
       <SiteHeader />
       <main id="main">
         <Hero />
-        <ActivityTicker />
         <Programs />
         <Tools />
         <Pathway />

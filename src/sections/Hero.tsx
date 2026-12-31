@@ -15,11 +15,6 @@ export function Hero() {
 
       <div className={`container ${styles.inner}`}>
         <div className={styles.copy}>
-          <p className={styles.status}>
-            <span className={styles.pulse} aria-hidden="true" />
-            <span className={styles.statusLong}>{hero.status}</span>
-            <span className={styles.statusShort}>{hero.statusShort}</span>
-          </p>
           <h1 id="hero-title" className={styles.title}>
             <Lines lines={hero.title} />
           </h1>

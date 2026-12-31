@@ -29,7 +29,7 @@ export const hero = {
   status: 'Genesis — six-week pathway · applications open',
   statusShort: 'Genesis · 6 weeks · open',
   title: ['Build in', 'the open.'],
-  lede: 'Open Source Guild trains, connects and funds open-source contributors. Start with Genesis, our six-week pathway, and Architect v2, the CLI that helps you understand any codebase faster.',
+  lede: 'Open Source Guild trains, connects and funds Bitcoin open-source contributors in Insular East Africa.',
   terminalTitle: 'genesis — zsh',
   terminal: [
     [{ t: '~/osguild', tone: 'green' }, { t: ' architect map osguild/genesis' }],
@@ -39,21 +39,6 @@ export const hero = {
     [{ t: '✓', tone: 'lime' }, { t: ' Progress Hub: Spartan @you → Week 4' }],
   ] satisfies TermLine[],
 }
-
-export type TickerItem = {
-  source: string
-  status: string
-  tone: 'lime' | 'green'
-  text: string
-}
-
-export const ticker: TickerItem[] = [
-  { source: 'osguild/genesis #0012', status: 'merged', tone: 'lime', text: 'docs: fix typo in setup guide' },
-  { source: 'progress-hub', status: 'week 4', tone: 'green', text: 'Spartan @ada started Build week' },
-  { source: 'osguild/genesis #0011', status: 'review', tone: 'green', text: 'feat: add dark mode to dashboard' },
-  { source: 'osguild/genesis #0010', status: 'merged', tone: 'lime', text: 'test: cover the payment edge cases' },
-  { source: 'progress-hub', status: 'week 2', tone: 'green', text: 'Spartan @lin mapped a first codebase' },
-]
 
 export const programs = {
   eyebrow: 'Programs',
